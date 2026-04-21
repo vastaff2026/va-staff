@@ -1,0 +1,15 @@
+va-staff/
+„ 
+„¥„Ÿ index.html
+„¥„Ÿ styles.css
+„¥„Ÿ script.js
+„ 
+„¥„Ÿ data/
+„    „¥„Ÿ products.json
+„    „¤„Ÿ services.json
+„ 
+„¤„Ÿ images/
+    „¥„Ÿ logo.png
+    „¥„Ÿ default-product.jpg
+    „¥„Ÿ default-service.jpg
+    „¥„Ÿ default-project.jpg

@@ -1,0 +1,23 @@
+[
+  {
+    "id": "cement1",
+    "name": "Dangote Cement 50kg",
+    "description": "High-quality cement suitable for all construction work.",
+    "image": "images/default-product.jpg",
+    "price": 6500
+  },
+  {
+    "id": "cement2",
+    "name": "CIMENCAM Cement 50kg",
+    "description": "Reliable cement for structural and finishing work.",
+    "image": "images/default-product.jpg",
+    "price": 6200
+  },
+  {
+    "id": "tool1",
+    "name": "Construction Shovel",
+    "description": "Durable steel shovel for mixing and loading cement.",
+    "image": "images/default-product.jpg",
+    "price": 3500
+  }
+]

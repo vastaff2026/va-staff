@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>V.A STAFF | Staffing Cement & Building Materials</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="top-header">
+    <div class="header-left">
+      <img src="images/logo.svg" class="logo" alt="V.A STAFF Logo">
+      <div class="brand">
+        <h1>V.A STAFF</h1>
+        <span>Staffing Cement & Building Materials</span>
+      </div>
+    </div>
+
+    <div class="header-right">
+      <div class="cart-summary" data-tab="shop">
+        🛒 <span id="cart-count">0</span> items
+      </div>
+      <a href="https://wa.me/237653517350" target="_blank" class="header-whatsapp">
+        WhatsApp: +237 653 517 350
+      </a>
+    </div>
+  </header>
+
+  <!-- NAVIGATION -->
+  <nav class="nav-tabs">
+    <button class="tab-btn active" data-tab="home">Home</button>
+    <button class="tab-btn" data-tab="products">Products</button>
+    <button class="tab-btn" data-tab="services">Services</button>
+    <button class="tab-btn" data-tab="gallery">Gallery</button>
+    <button class="tab-btn" data-tab="shop">Shop</button>
+    <button class="tab-btn" data-tab="access">Access</button>
+    <button class="tab-btn" data-tab="contact">Contact</button>
+  </nav>
+
+  <main>
+
+    <!-- HOME -->
+    <section id="home" class="tab-section visible">
+      <div class="home-layout">
+        <div class="home-text">
+          <h2>Welcome to V.A STAFF</h2>
+
+          <p class="photo-count">
+            We currently have <span id="gallery-count">0</span> pictures in our gallery.
+          </p>
+
+          <p class="long-description">
+            V.A STAFF supplies staffing cement, building materials, and construction accessories across Cameroon.
+            We focus on quality, reliability, and customer satisfaction.
+          </p>
+
+          <button class="btn-primary" data-tab="shop">Start Shopping</button>
+
+          <div class="video-block">
+            <h3>About V.A STAFF</h3>
+            <video controls>
+              <source src="videos/about-va-staff.mp4" type="video/mp4">
+            </video>
+          </div>
+        </div>
+
+        <div class="home-image">
+          <img src="images/default-product.jpg" alt="V.A STAFF Products">
+        </div>
+      </div>
+    </section>
+
+    <!-- PRODUCTS -->
+    <section id="products" class="tab-section">
+      <h2>Products</h2>
+      <div id="product-list" class="grid"></div>
+    </section>
+
+    <!-- SERVICES -->
+    <section id="services" class="tab-section">
+      <h2>Services</h2>
+      <div id="service-list" class="grid"></div>
+
+      <div class="video-block">
+        <h3>Our Services in Action</h3>
+        <video controls>
+          <source src="videos/services-demo.mp4" type="video/mp4">
+          Your browser does not support the video tag.
+        </video>
+      </div>
+    </section>
+
+    <!-- GALLERY -->
+    <section id="gallery" class="tab-section">
+      <h2>Gallery</h2>
+      <div id="gallery-grid" class="gallery-grid"></div>
+
+      <div class="video-block">
+        <h3>Project Highlights</h3>
+        <video controls>
+          <source src="videos/projects-highlight.mp4" type="video/mp4">
+          Your browser does not support the video tag.
+        </video>
+      </div>
+    </section>
+
+    <!-- SHOP -->
+    <section id="shop" class="tab-section">
+      <h2>Shop</h2>
+
+      <div class="search-bar">
+        <input type="text" id="product-search" placeholder="Search products...">
+      </div>
+
+      <div class="shop-layout">
+        <div class="shop-products">
+          <div id="shop-products" class="grid"></div>
+        </div>
+
+        <aside class="cart-panel">
+          <h3>Your Basket</h3>
+          <div id="cart-items"></div>
+
+          <div class="cart-summary-box">
+            <div class="cart-line total">
+              <span>Total:</span>
+              <span id="cart-total">0 FCFA</span>
+            </div>
+          </div>
+
+          <button id="checkout-btn" class="btn-primary full-width">Checkout</button>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ACCESS -->
+    <section id="access" class="tab-section">
+      <h2>Access</h2>
+      <p>Find our shop at Mile 10 Bambili, Bamenda, Cameroon.</p>
+
+      <div class="map-wrapper">
+        <iframe
+          class="map-frame"
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3979.674969958464!2d10.1595!3d5.9606!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x10610d8e4e3b1c6f%3A0x3a3e0b4a0b0b0c0!2sMile%2010%20Bambili%2C%20Bamenda%2C%20Cameroon!5e0!3m2!1sen!2scm!4v1700000000000"
+          allowfullscreen=""
+          loading="lazy">
+        </iframe>
+      </div>
+
+      <div class="hand-map">
+        <h3>Hand-drawn Direction Map</h3>
+        <img src="images/hand-drawn-map.png" alt="Hand drawn map to V.A STAFF">
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="tab-section">
+      <h2>Contact Us</h2>
+
+      <form class="contact-form" onsubmit="event.preventDefault(); alert('Thank you for contacting V.A STAFF. We will get back to you soon.');">
+        <label>Your Name</label>
+        <input type="text" required placeholder="Enter your name">
+
+        <label>Your Email</label>
+        <input type="email" required placeholder="Enter your email">
+
+        <label>Your Message</label>
+        <textarea required placeholder="Write your message"></textarea>
+
+        <button class="btn-primary">Send Message</button>
+      </form>
+
+      <h3>Shop Details</h3>
+      <p><strong>Location:</strong> Mile 10 Bambili, Bamenda, Cameroon</p>
+      <p><strong>Email:</strong> vastaff2026@gmail.com</p>
+      <p><strong>WhatsApp / Tel:</strong> +237 653 517 350</p>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> V.A STAFF</p>
+  </footer>
+
+  <!-- PAYMENT POPUP -->
+  <div id="momo-popup" class="popup">
+    <div class="popup-content">
+      <h3>Payment Options</h3>
+      <p>You can pay using:</p>
+      <ul class="payment-list">
+        <li><strong>Cash:</strong> Pay directly at our shop after confirming your order.</li>
+        <li><strong>Mobile Money (MoMo):</strong> +237 653 918 519</li>
+      </ul>
+      <p>After MoMo payment, send a screenshot to our WhatsApp.</p>
+      <button onclick="closeMomoPopup()" class="btn-primary">Close</button>
+    </div>
+  </div>
+
+  <!-- WHATSAPP BUTTON WITH ORDER SUMMARY -->
+  <a id="wa-order-btn" target="_blank" class="whatsapp-btn">💬</a>
+
+  <script src="script.js"></script>
+</body>
+</html>

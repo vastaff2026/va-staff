@@ -1,0 +1,12 @@
+[
+  {
+    "name": "Delivery Service",
+    "description": "Fast delivery to all areas in Bamenda and surrounding regions.",
+    "image": "images/default-service.jpg"
+  },
+  {
+    "name": "Bulk Supply",
+    "description": "We supply cement and materials in large quantities for contractors and projects.",
+    "image": "images/default-service.jpg"
+  }
+]
